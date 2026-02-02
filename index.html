@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ការសិក្សាអំពី List ក្នុង HTML</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Battambang', 'Khmer OS Content', sans-serif;
+        }
+        
+        body {
+            background-color: #f0f8ff;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #4CAF50;
+            padding-bottom: 20px;
+        }
+        
+        h1 {
+            color: #2E8B57;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #3CB371;
+            border-left: 5px solid #4CAF50;
+            padding-left: 15px;
+            margin-top: 30px;
+        }
+        
+        h3 {
+            color: #2E8B57;
+        }
+        
+        .list-section {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            border: 1px solid #ddd;
+        }
+        
+        ul, ol, dl {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        dt {
+            font-weight: bold;
+            color: #2E8B57;
+            margin-top: 10px;
+        }
+        
+        dd {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .code-example {
+            background-color: #f5f5f5;
+            border-left: 4px solid #4CAF50;
+            padding: 15px;
+            margin: 20px 0;
+            font-family: monospace;
+            overflow-x: auto;
+            border-radius: 5px;
+        }
+        
+        .note {
+            background-color: #e7f3e7;
+            border-left: 4px solid #4CAF50;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .example {
+            background-color: #e8f4f8;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #666;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            h2 {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ការសិក្សាអំពី List (បញ្ជី) ក្នុង HTML</h1>
+            <p>មេរៀននេះនឹងបង្ហាញពីប្រភេទ List ទាំងអស់ក្នុង HTML និងរបៀបប្រើប្រាស់វា។</p>
+        </header>
+        
+        <section>
+            <h2>ប្រភេទ List ក្នុង HTML</h2>
+            <p>ក្នុង HTML មាន List ចំនួន ៣ ប្រភេទ៖</p>
+            <ol>
+                <li>Unordered List (បញ្ជីគ្មានលេខ) - ប្រើសម្រាប់បញ្ជីធាតុដែលគ្មានលំដាប់</li>
+                <li>Ordered List (បញ្ជីមានលេខ) - ប្រើសម្រាប់បញ្ជីធាតុដែលមានលំដាប់</li>
+                <li>Description List (បញ្ជីពិពណ៌នា) - ប្រើសម្រាប់បញ្ជីពាក្យនិងការពិពណ៌នា</li>
+            </ol>
+        </section>
+        
+        <div class="list-section">
+            <h2>១. Unordered List (បញ្ជីគ្មានលេខ)</h2>
+            <p>Unordered List ត្រូវបានបង្កើតដោយប្រើ tag <code>&lt;ul&gt;</code> ហើយធាតុនីមួយៗត្រូវបានបង្កើតដោយ tag <code>&lt;li&gt;</code>។</p>
+            
+            <div class="code-example">
+                <strong>កូដ HTML:</strong><br>
+                &lt;ul&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;កាហ្វេ&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;តែ&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;ទឹកដោះគោ&lt;/li&gt;<br>
+                &lt;/ul&gt;
+            </div>
+            
+            <div class="example">
+                <h3>លទ្ធផល:</h3>
+                <ul>
+                    <li>កាហ្វេ</li>
+                    <li>តែ</li>
+                    <li>ទឹកដោះគោ</li>
+                </ul>
+            </div>
+            
+            <div class="note">
+                <strong>ចំណាំ:</strong> Unordered List អាចមានប្រភេទ marker ផ្សេងៗគ្នា (រង្វង់, ការ៉េ, រង្វង់ទទេ) ដោយប្រើ CSS លក្ខណៈ <code>list-style-type</code>។
+            </div>
+        </div>
+        
+        <div class="list-section">
+            <h2>២. Ordered List (បញ្ជីមានលេខ)</h2>
+            <p>Ordered List ត្រូវបានបង្កើតដោយប្រើ tag <code>&lt;ol&gt;</code> ហើយធាតុនីមួយៗត្រូវបានបង្កើតដោយ tag <code>&lt;li&gt;</code>។</p>
+            
+            <div class="code-example">
+                <strong>កូដ HTML:</strong><br>
+                &lt;ol&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;លាងដៃឲ្យស្អាត&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;ដាក់ម្សៅ&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;លាបប្រេង&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;ចំអិនឆ្អិន&lt;/li&gt;<br>
+                &lt;/ol&gt;
+            </div>
+            
+            <div class="example">
+                <h3>លទ្ធផល:</h3>
+                <ol>
+                    <li>លាងដៃឲ្យស្អាត</li>
+                    <li>ដាក់ម្សៅ</li>
+                    <li>លាបប្រេង</li>
+                    <li>ចំអិនឆ្អិន</li>
+                </ol>
+            </div>
+            
+            <div class="note">
+                <strong>ចំណាំ:</strong> Ordered List អាចចាប់ផ្តើមពីលេខផ្សេងដោយប្រើ attribute <code>start</code> និងប្រភេទ numbering ផ្សេងៗគ្នា (លេខ, អក្សរ, លេខរ៉ូម) ដោយប្រើ attribute <code>type</code>។
+            </div>
+        </div>
+        
+        <div class="list-section">
+            <h2>៣. Description List (បញ្ជីពិពណ៌នា)</h2>
+            <p>Description List ត្រូវបានបង្កើតដោយប្រើ tag <code>&lt;dl&gt;</code>។ វាមានពាក្យ (term) ដែលត្រូវបានកំណត់ដោយ tag <code>&lt;dt&gt;</code> និងការពិពណ៌នា (description) ដែលត្រូវបានកំណត់ដោយ tag <code>&lt;dd&gt;</code>។</p>
+            
+            <div class="code-example">
+                <strong>កូដ HTML:</strong><br>
+                &lt;dl&gt;<br>
+                &nbsp;&nbsp;&lt;dt&gt;HTML&lt;/dt&gt;<br>
+                &nbsp;&nbsp;&lt;dd&gt;ភាសាសម្គាល់សម្រាប់បង្កើតទំព័រវេប&lt;/dd&gt;<br>
+                <br>
+                &nbsp;&nbsp;&lt;dt&gt;CSS&lt;/dt&gt;<br>
+                &nbsp;&nbsp;&lt;dd&gt;ភាសាសម្រាប់រចនារូបរាងទំព័រវេប&lt;/dd&gt;<br>
+                <br>
+                &nbsp;&nbsp;&lt;dt&gt;JavaScript&lt;/dt&gt;<br>
+                &nbsp;&nbsp;&lt;dd&gt;ភាសាសម្រាប់បង្កើតទំព័រវេបមានអន្តរកម្ម&lt;/dd&gt;<br>
+                &lt;/dl&gt;
+            </div>
+            
+            <div class="example">
+                <h3>លទ្ធផល:</h3>
+                <dl>
+                    <dt>HTML</dt>
+                    <dd>ភាសាសម្គាល់សម្រាប់បង្កើតទំព័រវេប</dd>
+                    
+                    <dt>CSS</dt>
+                    <dd>ភាសាសម្រាប់រចនារូបរាងទំព័រវេប</dd>
+                    
+                    <dt>JavaScript</dt>
+                    <dd>ភាសាសម្រាប់បង្កើតទំព័រវេបមានអន្តរកម្ម</dd>
+                </dl>
+            </div>
+        </div>
+        
+        <div class="list-section">
+            <h2>៤. List ជាន់ (Nested List)</h2>
+            <p>យើងអាចដាក់ List នៅក្នុង List ផ្សេងទៀតបាន ដែលគេហៅថា Nested List។</p>
+            
+            <div class="code-example">
+                <strong>កូដ HTML:</strong><br>
+                &lt;ul&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;ប្រទេសកម្ពុជា&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;ប្រទេសថៃ<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&lt;ul&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;បាងកក&lt;/li&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;ជ័យម៉ៃ&lt;/li&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&lt;/ul&gt;<br>
+                &nbsp;&nbsp;&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;ប្រទេសឡាវ&lt;/li&gt;<br>
+                &lt;/ul&gt;
+            </div>
+            
+            <div class="example">
+                <h3>លទ្ធផល:</h3>
+                <ul>
+                    <li>ប្រទេសកម្ពុជា</li>
+                    <li>ប្រទេសថៃ
+                        <ul>
+                            <li>បាងកក</li>
+                            <li>ជ័យម៉ៃ</li>
+                        </ul>
+                    </li>
+                    <li>ប្រទេសឡាវ</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="note">
+            <h3>សង្ខេបអំពី List ក្នុង HTML</h3>
+            <ul>
+                <li><strong>&lt;ul&gt;</strong> - Unordered List (បញ្ជីគ្មានលេខ)</li>
+                <li><strong>&lt;ol&gt;</strong> - Ordered List (បញ្ជីមានលេខ)</li>
+                <li><strong>&lt;li&gt;</strong> - List Item (ធាតុក្នុងបញ្ជី) សម្រាប់ទាំង &lt;ul&gt; និង &lt;ol&gt;</li>
+                <li><strong>&lt;dl&gt;</strong> - Description List (បញ្ជីពិពណ៌នា)</li>
+                <li><strong>&lt;dt&gt;</strong> - Description Term (ពាក្យក្នុងបញ្ជីពិពណ៌នា)</li>
+                <li><strong>&lt;dd&gt;</strong> - Description Details (ព័ត៌មានលម្អិតក្នុងបញ្ជីពិពណ៌នា)</li>
+            </ul>
+            <p>List គឺជាធាតុសំខាន់ក្នុងការរៀបចំទិន្នន័យឲ្យមានសណ្តាប់ធ្នាប់ និងងាយស្រួលអាននៅលើទំព័រវេប។</p>
+        </div>
+        
+        <footer>
+            <p>© 2026 មេរៀន HTML - ការសិក្សាអំពី List</p>
+            <p></p>Tech by Chomroern</p>
+        </footer>
+    </div>
+</body>
+</html>
